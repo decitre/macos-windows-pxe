@@ -1,0 +1,11 @@
+.test/
+runtime/
+.DS_Store
+*.iso
+*.efi
+*.wim
+*.swm
+*.esd
+*.tar.gz
+*.log
+.stage.*/

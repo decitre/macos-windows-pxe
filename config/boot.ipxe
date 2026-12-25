@@ -1,0 +1,6 @@
+#!ipxe
+kernel http://192.168.50.1:8080/wimboot
+initrd http://192.168.50.1:8080/Boot/BCD BCD
+initrd http://192.168.50.1:8080/Boot/boot.sdi boot.sdi
+initrd http://192.168.50.1:8080/sources/boot.wim boot.wim
+boot
